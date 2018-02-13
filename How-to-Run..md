@@ -1,3 +1,3 @@
-Download Project from git.
-Open project in eclipse.
-Run it as Maven project.
+* Download Project from git.
+* Open project in eclipse.
+* Run it as Maven project.
